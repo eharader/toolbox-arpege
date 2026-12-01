@@ -240,6 +240,8 @@ echo "NAMSFXpgd="$SAVEDIR"/NAMSFXpgd">>newCONFIGFILE
 echo "NAMSFXc927="$SAVEDIR"/NAMSFXc927">>newCONFIGFILE
 echo "NAMSFXc923="$SAVEDIR"/NAMSFXc923">>newCONFIGFILE
 
+echo "newCONFIGFILE created under "$SAVEDIR"/newCONFIGFILE"
+
 # === WORK IN PROGRESS ===
 # Creates the ${GEOM}C.grid, ${GEOM}CI.grid and ${GEOM}CIE.grid files 
 # 

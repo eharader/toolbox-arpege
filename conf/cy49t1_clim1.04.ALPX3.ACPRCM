@@ -8,7 +8,7 @@ LELAM=.FALSE.
 
 #=== Binaries
 #pack=/scratch/climat/packs/CY49T1_clim1.04.IMPIIFC2302DP.y/bin
-pack=/home/gmgec/mrgo/lenobler/packs/arome_v7.4.IMPIIFC2302DP.y/bin
+pack=/home/gmgec/mrgo/lenobler/packs/arome_v7.4.2.IMPIIFC2302DP.y/bin
 EXEPGD=$pack/PGD
 EXEPREP=$pack/PREP
 EXEARP=$pack/MASTERODB
@@ -37,8 +37,9 @@ NAMSFXpgd=$NAMSFX ; NAMSFXc923=$NAMSFX ; NAMSFXc927=$NAMSFX
 
 
 #=== Restarts
-resdir=/scratch/climat/CEDRE/restart/sfx/tl127r/v7
-FA_PGDFILE=$resdir/PGD.AGCM.tl127r.cy49t1_clim1.03.fa
+resdir=/scratch/work/haradercoustaue/DATA/ERA5/ALPX3/sfx/restart
+FA_INITFILE=$resdir/RESFXALPX3-0.00-cy46-ref202301.sfx
+FA_PGDFILE=$resdir/PGD.fa
 CLIMDIR=/scratch/work/haradercoustaue/arome/tests/ALPX3/c923/cy49t1_clim1.04.ALPX3.ACPRCM
 
 #=== PGD Input Data

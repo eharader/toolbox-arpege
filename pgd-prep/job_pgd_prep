@@ -16,7 +16,7 @@
 #
 #SBATCH -p shared
 #SBATCH --ntasks 1
-#SBATCH --time=05:00:00
+#SBATCH --time=01:00:00
 #SBATCH -J pgd-prep_climat
 #SBATCH -o pgd-prep_climat.o%j
 #SBATCH --mem=200Gb
